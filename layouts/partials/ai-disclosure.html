@@ -3,10 +3,14 @@
 {{- if eq .Section "posts" -}}
   {{- $variants := dict
     "none" (dict "label" "Written without an LLM" "modifier" "none")
-    "llm-corrected" (dict "label" "Corrected with an LLM" "modifier" "llm-corrected")
+    "llm-corrected" (dict
+      "label" "Corrected with an LLM"
+      "modifier" "llm-corrected"
+      "tooltip" "I wrote this article myself, but an LLM reviewed the language and improved it to be more idiomatic."
+    )
   -}}
   {{- with index $variants (.Params.aiAssistance | default "none") -}}
     <span class="px-2 text-primary-500">&middot;</span>
-    <span class="ai-badge ai-badge--{{ .modifier }}">{{ .label }}</span>
+    <span class="ai-badge ai-badge--{{ .modifier }}"{{ with .tooltip }} data-tooltip="{{ . }}" tabindex="0"{{ end }}>{{ .label }}</span>
   {{- end -}}
 {{- end -}}
