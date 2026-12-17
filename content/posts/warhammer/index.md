@@ -3,7 +3,7 @@ title: "I started painting Warhammer figurines again"
 summary: "How a failed childhood attempt, a few years of Total War and about 395 euros got me painting a Wood Elves army for Warhammer: The Old World"
 date: "2026-12-16"
 aiAssistance: "llm-corrected"
-# draft: true
+draft: true
 ---
 
 {{< lead >}}A failed childhood attempt, a few years of Total War, and about 395 euros later: how I got back into painting miniatures.{{< /lead >}}
