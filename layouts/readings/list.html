@@ -65,6 +65,19 @@
         color: rgba(var(--color-primary-700), 1);
     }
 
+    /* --- Dark mode --- */
+    .dark .readings-summary,
+    .dark .readings-book-author { color: rgba(var(--color-neutral-400), 1); }
+    .dark .readings-timeline::before { background: rgba(var(--color-neutral-600), 1); }
+    .dark .readings-icon {
+        background: rgba(var(--color-primary-900), 1);
+        border-color: rgba(var(--color-neutral-800), 1);
+    }
+    .dark .readings-icon svg { color: rgba(var(--color-primary-300), 1); }
+    .dark .readings-icon-active { background: rgba(var(--color-primary-500), 1); }
+    .dark .readings-icon-active svg { color: #fff; }
+    .dark .readings-book { color: rgba(var(--color-neutral-200), 1); }
+
     /* Pulsing dot for currently reading */
     .readings-icon-active {
         background: rgba(var(--color-primary-500), 1);
@@ -136,7 +149,7 @@
 
 <h3 class="text-xl font-bold dark:text-white">{{ .Title }}</h3>
 
-<p class="my-4 text-gray-500">
+<p class="my-4 text-neutral-500 dark:text-neutral-400">
     {{ .Content }}
 </p>
 
