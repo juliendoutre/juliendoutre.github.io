@@ -3,7 +3,7 @@ title: "I started painting Warhammer figurines again"
 summary: "How a failed childhood attempt, a few years of Total War and about 395 euros got me painting a Wood Elves army for Warhammer: The Old World"
 date: "2026-12-16"
 aiAssistance: "llm-corrected"
-draft: true
+# draft: true
 ---
 
 {{< lead >}}A failed childhood attempt, a few years of Total War, and about 395 euros later: how I got back into painting miniatures.{{< /lead >}}
@@ -16,7 +16,7 @@ When I was younger, I had already tried my hand at painting figurines, but the o
 
 I wanted to start again, so I watched a few YouTube videos of people saying they had had a similarly unsuccessful first attempt but persisted, and who shared the resources that helped them get to the next level.
 
-So I wanted to do this properly, but first I realized the landscape had changed quite significantly over a decade. The good old [Warhammer Fantasy Battles](https://en.wikipedia.org/wiki/Warhammer_(game)) game (a tabletop wargame where two players face off with armies of painted miniatures) seemed to have been replaced by a new version called [Age of Sigmar](https://en.wikipedia.org/wiki/Warhammer_Age_of_Sigmar), with new factions, gameplay a bit closer to [Warhammer 40k](https://en.wikipedia.org/wiki/Warhammer_40,000) (the space setting of Warhammer), round bases and smaller squads fighting against each other.
+So I wanted to do this properly, but first I realized the landscape had changed quite significantly over the past decade. The good old [Warhammer Fantasy Battles](https://en.wikipedia.org/wiki/Warhammer_(game)) game (a tabletop wargame where two players face off with armies of painted miniatures) seemed to have been replaced by a new version called [Age of Sigmar](https://en.wikipedia.org/wiki/Warhammer_Age_of_Sigmar), with new factions, gameplay a bit closer to [Warhammer 40k](https://en.wikipedia.org/wiki/Warhammer_40,000) (the space setting of Warhammer), round bases and smaller squads fighting against each other.
 
 Fortunately for me, I was apparently not the only person nostalgic for the older game with square bases (maybe the Total War games helped a bit in reviving the hype around the fantasy setting) and for a less grim scenery than 40k (whose atmosphere is really too depressing for me), and [Games Workshop](https://en.wikipedia.org/wiki/Games_Workshop) had actively started re-releasing a new version of what they now call "the Old World". It is a "rank and flank" game: regiments of figurines on square bases move in tight blocks across the table, just like in the game I remembered from my childhood.
 
