@@ -11,7 +11,8 @@ For the past two years, I've been part of the SDLC Security team at Datadog. Our
 
 I also presented this latest project at the Datadog London Summit in 2026:
 - https://youtu.be/adnGvTTL5vA
+
 and at Virus Bulletin 2026:
-https://youtu.be/QBLyxvdGjzo
+- https://youtu.be/QBLyxvdGjzo
 
 See you next time :wave:

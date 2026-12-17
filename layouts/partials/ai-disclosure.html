@@ -1,0 +1,12 @@
+{{- /* Badge shown in the article meta row, next to date and reading time.
+  Styled by assets/css/custom.css (the theme's Tailwind stylesheet is precompiled). */ -}}
+{{- if eq .Section "posts" -}}
+  {{- $variants := dict
+    "none" (dict "label" "Written without AI" "modifier" "none")
+    "llm-corrected" (dict "label" "Corrected with an LLM" "modifier" "llm-corrected")
+  -}}
+  {{- with index $variants (.Params.aiAssistance | default "none") -}}
+    <span class="px-2 text-primary-500">&middot;</span>
+    <span class="ai-badge ai-badge--{{ .modifier }}">{{ .label }}</span>
+  {{- end -}}
+{{- end -}}

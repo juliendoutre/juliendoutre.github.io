@@ -1,0 +1,35 @@
+/* AI assistance disclosure badge, see layouts/partials/ai-disclosure.html.
+   Congo ships a precompiled Tailwind stylesheet, so custom colours live here. */
+.ai-badge {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid;
+  border-radius: 9999px;
+  padding: 0.125rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.ai-badge--none {
+  border-color: #86efac;
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.ai-badge--llm-corrected {
+  border-color: #fcd34d;
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.dark .ai-badge--none {
+  border-color: #15803d;
+  background-color: rgba(20, 83, 45, 0.4);
+  color: #bbf7d0;
+}
+
+.dark .ai-badge--llm-corrected {
+  border-color: #b45309;
+  background-color: rgba(120, 53, 15, 0.4);
+  color: #fde68a;
+}
