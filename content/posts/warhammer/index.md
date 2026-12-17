@@ -20,7 +20,7 @@ So I wanted to do this properly, but first I realized the landscape had changed 
 
 Fortunately for me, I was apparently not the only person nostalgic for the older game with square bases (maybe the Total War games helped a bit in reviving the hype around the fantasy setting) and for a less grim scenery than 40k (whose atmosphere is really too depressing for me), and [Games Workshop](https://en.wikipedia.org/wiki/Games_Workshop) had actively started re-releasing a new version of what they now call "the Old World". It is a "rank and flank" game: regiments of figurines on square bases move in tight blocks across the table, just like in the game I remembered from my childhood.
 
-Only a subset of the originally available factions had been released, and since I love outdoor activities and nature in general, I did not hesitate much before picking the [Wood Elves](https://www.warhammer.com/en-GB/shop/the-old-world/wood-elf-realms) as my new project, despite all the players' disclaimers about how difficult they are to play with (they are fragile units, a bit like a scalpel you need to use very precisely in battle). But I figured I would spend more time building, painting and looking at this army than playing, and I definitely found their models super cool.
+Only a subset of the originally available factions had been released, and since I love outdoor activities and nature in general, I did not hesitate much before picking the [Wood Elves](https://www.warhammer.com/fr-FR/shop/the-old-world/armies-of-the-old-world/wood-elf-realms) as my new project, despite all the players' disclaimers about how difficult they are to play with (they are fragile units, a bit like a scalpel you need to use very precisely in battle). But I figured I would spend more time building, painting and looking at this army than playing, and I definitely found their models super cool.
 
 Speaking of models, I managed to get one of the last battalion boxes, which contained a re-release of fairly recent models, dating back to 2014 for most of them (only the archers were a bit older, from 2009 or something). It seemed like a pretty good deal to me, as it contained quite a lot of minis (enough to keep me busy for an entire year) and they looked like a solid army core, with infantry, archers and cavalry.
 
@@ -113,11 +113,11 @@ Retrospectively, getting started again cost me:
 | Balsa wood for movement trays                       |       30 |
 | **Total**                                           | **~395** |
 
-So definitely not a cheap hobby... That being said, for the time I spent on it, it's probably not that crazy (compared to, let's say, a cinema ticket). I also made some mistakes (like buying paints I did not need, or the arcane journal) that I could have avoided to bring the budget down.
+So definitely not a cheap hobby... That being said, for the time I spent on it, it's probably not that crazy (compared to, let's say, a cinema ticket hourly rate). I also made some mistakes (like buying paints I did not need, or the arcane journal) that I could have avoided to bring the budget down.
 
-To conclude, it feels to me like it's easier than ever to get started, with all the good resources on the Internet, on YouTube, etc.
+To conclude, it feels to me like it's easier than ever to get started, with all the good resources on the Internet, on YouTube, *etc*.
 
-So maybe in a next blog post, I'll talk about some new techniques I want to try, like zenithal priming, airbrushing, contrast paints, etc.
+Maybe in a next blog post, I'll talk about some new techniques I want to try, like zenithal priming, airbrushing, contrast paints, *etc*.
 
 See you next time, maybe at a game table :wave:
 
