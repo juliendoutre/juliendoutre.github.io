@@ -2,11 +2,21 @@
 title: "Readings"
 layout: "readings"
 readings:
+  - date: "December 2026"
+    books:
+      - title: "Rendre l'eau à la terre"
+        author: "Baptiste Morizot & Suzanne Husky"
+        currently_reading: true
+  - date: "November 2026"
+    books:
+      - title: "The Expanse 1: L'Éveil du Léviathan"
+        author: "James S. A. Corey"
+      - title: "La Bascule"
+        author: "Johann Chapoutot"
   - date: "June 2026"
     books:
       - title: "Le Pouvoir psychiatrique. Cours au Collège de France (1973-1974)"
         author: "Michel Foucault"
-        currently_reading: true
       - title: "Le sens du bétail"
         author: "Ulysse Thevenon"
   - date: "April 2026"
