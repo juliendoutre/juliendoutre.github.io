@@ -1,6 +1,7 @@
 /* AI assistance disclosure badge, see layouts/partials/ai-disclosure.html.
    Congo ships a precompiled Tailwind stylesheet, so custom colours live here. */
 .ai-badge {
+  position: relative;
   display: inline-flex;
   align-items: center;
   border: 1px solid;
@@ -10,6 +11,49 @@
   font-weight: 500;
 }
 
+/* Badges carrying a data-tooltip expand an explanation card below themselves on
+   hover or keyboard focus. */
+.ai-badge[data-tooltip] {
+  cursor: help;
+}
+
+.ai-badge[data-tooltip]::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 20;
+  width: max-content;
+  max-width: min(22rem, 80vw);
+  margin-top: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  background-color: #f9fafb;
+  color: #1f2937;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.4;
+  white-space: normal;
+  opacity: 0;
+  transform: scaleY(0.8);
+  transform-origin: top left;
+  pointer-events: none;
+  transition: opacity 120ms ease, transform 120ms ease;
+}
+
+.ai-badge[data-tooltip]:hover::after,
+.ai-badge[data-tooltip]:focus-visible::after {
+  opacity: 1;
+  transform: scaleY(1);
+}
+
+.dark .ai-badge[data-tooltip]::after {
+  border-color: #4b5563;
+  background-color: #1f2937;
+  color: #f3f4f6;
+}
+
 .ai-badge--none {
   border-color: #86efac;
   background-color: #dcfce7;
@@ -17,9 +61,9 @@
 }
 
 .ai-badge--llm-corrected {
-  border-color: #fcd34d;
-  background-color: #fef3c7;
-  color: #92400e;
+  border-color: #fde047;
+  background-color: #fef9c3;
+  color: #854d0e;
 }
 
 .dark .ai-badge--none {
@@ -29,7 +73,7 @@
 }
 
 .dark .ai-badge--llm-corrected {
-  border-color: #b45309;
-  background-color: rgba(120, 53, 15, 0.4);
-  color: #fde68a;
+  border-color: #ca8a04;
+  background-color: rgba(66, 32, 6, 0.4);
+  color: #fef08a;
 }
