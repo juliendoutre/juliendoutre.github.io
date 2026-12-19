@@ -1,10 +1,10 @@
 ---
 title: "I started painting Warhammer figurines... again"
-summary: "How a failed childhood attempt, a few years of Total War and about 395 euros got me painting a Wood Elves army for Warhammer: The Old World"
-date: "2026-12-16"
+summary: "Painting a Wood Elves army for Warhammer: The Old World"
+date: "2026-12-19"
 ---
 
-{{< lead >}}A mixed childhood attempt, a few years of Total War, and about 395 euros later: how I got back into painting miniatures.{{< /lead >}}
+{{< lead >}}Painting a Wood Elves army for Warhammer: The Old World.{{< /lead >}}
 
 Well, maybe it was bound to happen, but here we go again.
 
@@ -95,21 +95,21 @@ Retrospectively, getting started again cost me:
 
 | Item                                                | Cost (€) |
 | :-------------------------------------------------- | -------: |
-| Battalion box                                       |      126 |
-| Initial paint set + tools                           |       28 |
-| Brushes                                             |       20 |
+| Battalion box                                       |     ~130 |
+| Two additional characters and a box of dryads       |      ~60 |
+| tools + glue + brushes                              |      ~30 |
 | Paint (including primer)                            |     ~100 |
-| Plastic glue                                        |        5 |
-| Arcane journal                                      |       18 |
-| Magnets                                             |       13 |
-| Synthetic grass                                     |        5 |
-| Two additional characters and a box of dryads       |       50 |
-| Balsa wood for movement trays                       |       30 |
-| **Total**                                           | **~395** |
+| Arcane journal                                      |      ~20 |
+| Magnets and synthetics grass, additional bases      |      ~20 |
+| Balsa wood for movement trays                       |      ~20 |
+| **Total**                                           | **~380** |
 
-So definitely not a cheap hobby... That being said, for the time I spent on it, it's probably not that crazy (compared to, let's say, a cinema ticket hourly rate). I also made some mistakes (like buying paints I did not real needed) that I could have avoided to bring the budget down.
+So definitely not a cheap hobby... That being said, for the time I spent on it, it's not that crazy (compared to, let's say, a cinema ticket hourly rate). I also made some mistakes (like buying paints I did not real needed) that I could have reduced my total spendings.
 
-To conclude, it feels to me like it's easier than ever to get started, with all the good resources on the Internet, on YouTube, *etc*.
+To conclude, it feels to me like it's easier than ever to get started, with all the good resources on the Internet. Here are a few I found particularly useful:
+- https://www.youtube.com/watch?v=BMbw_vHyR-0
+- https://www.youtube.com/watch?v=ReMwcsiaL2A
+- https://www.youtube.com/watch?v=1gYhadY1AsQ
 
 Maybe in a next blog post, I'll talk about some new techniques I want to try, like zenithal priming, airbrushing, contrast paints, transfer sheets, *etc*.
 
